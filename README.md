@@ -3,9 +3,9 @@ This project analyses the sales of a seasonal restaurant (April-October 2026) us
 
 **Live dashboard:** [Tableau Public Dashboard](https://public.tableau.com/app/profile/francesco.di.gangi/viz/Restaurantanalyticsmenuanddemandsyntheticdata/Restaurantanalyticsmenuanddemandsyntheticdata)
 
-![Menu engineering](restaurant-analytics-sql-tableau/images/01_menu_engineering.jpg)
+![Menu engineering](images/01_menu_engineering.jpg)
 
-![Demand patterns](restaurant-analytics-sql-tableau/images/02_demand_patterns.jpg)
+![Demand patterns](images/02_demand_patterns.jpg)
 
 ## Tools
 - PostgreSQL 18 and pgAdmin 4
