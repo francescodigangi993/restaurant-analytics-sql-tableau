@@ -1,0 +1,16 @@
+piatto_id,nome,categoria,prezzo
+1,Spaghetti alle vongole,primo,15.0
+2,Pasta alla Norma,primo,11.0
+3,Risotto ai gamberi rossi,primo,18.0
+4,Busiate al pesto trapanese,primo,12.0
+5,Spigola al forno,secondo,20.0
+6,Tonno in crosta di pistacchio,secondo,21.0
+7,Frittura di calamari,secondo,16.0
+8,Pollo al limone,secondo,13.0
+9,Involtini di maiale,secondo,14.0
+10,Tagliata di manzo,secondo,22.0
+11,Parmigiana di melanzane,antipasto,9.0
+12,Caponata,antipasto,8.0
+13,Insalata di pomodoro e mozzarella,antipasto,8.5
+14,Cannolo siciliano,dolce,6.0
+15,Patate al forno,contorno,5.0
